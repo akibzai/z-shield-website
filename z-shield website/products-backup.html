@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Industrial Safety Products | Z-SHIELD</title>
+<meta name="description" content="Explore Z-SHIELD industrial safety jackets, shoes, helmets and protective workwear. Bulk orders and private labelling available.">
+
+<style>
+:root{
+  --navy:#101d32;
+  --navy2:#182943;
+  --yellow:#ffd32a;
+  --white:#ffffff;
+  --light:#f3f5f8;
+  --text:#172033;
+  --muted:#697586;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--light);
+  color:var(--text);
+}
+header{
+  background:var(--navy);
+  padding:17px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.logo{
+  color:var(--yellow);
+  font-size:27px;
+  font-weight:900;
+  letter-spacing:2px;
+}
+.logo span{
+  display:block;
+  font-size:10px;
+  color:white;
+  letter-spacing:4px;
+  margin-top:3px;
+}
+nav{display:flex;gap:25px;flex-wrap:wrap}
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:bold;
+}
+nav a:hover{color:var(--yellow)}
+.header-btn{
+  background:var(--yellow);
+  color:var(--navy);
+  padding:12px 18px;
+  text-decoration:none;
+  border-radius:5px;
+  font-size:13px;
+  font-weight:bold;
+}
+.hero{
+  background:linear-gradient(120deg,#101d32,#243b59);
+  padding:75px 7%;
+  color:white;
+  position:relative;
+  overflow:hidden;
+}
+.hero-content{max-width:850px}
+.hero-label{
+  color:var(--yellow);
+  font-weight:bold;
+  font-size:13px;
+  letter-spacing:3px;
+  margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(35px,5vw,58px);
+  line-height:1.12;
+  margin-bottom:20px;
+}
+.hero h1 span{color:var(--yellow)}
+.hero p{
+  color:#d3dce9;
+  line-height:1.8;
+  max-width:620px;
+  font-size:16px;
+}
+.hero-btn{
+  display:inline-block;
+  background:var(--yellow);
+  color:var(--navy);
+  text-decoration:none;
+  font-weight:bold;
+  padding:15px 25px;
+  border-radius:5px;
+  margin-top:27px;
+}
+.trust{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:30px;
+  background:white;
+  padding:22px 15px;
+  box-shadow:0 3px 15px rgba(0,0,0,.04);
+}
+.trust div{
+  font-size:13px;
+  font-weight:bold;
+  color:var(--navy);
+}
+.container{
+  max-width:1250px;
+  margin:auto;
+  padding:55px 22px;
+}
+.section-heading{text-align:center;margin-bottom:35px}
+.section-heading small{
+  color:#a17b00;
+  font-weight:bold;
+  letter-spacing:3px;
+}
+.section-heading h2{
+  font-size:34px;
+  color:var(--navy);
+  margin:12px 0;
+}
+.section-heading p{color:var(--muted);line-height:1.6}
+.filters{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:35px;
+}
+.filter-btn{
+  padding:11px 18px;
+  border:1px solid #dce1e8;
+  background:white;
+  color:var(--navy);
+  border-radius:4px;
+  cursor:pointer;
+  font-weight:bold;
+}
+.filter-btn.active,.filter-btn:hover{
+  background:var(--navy);
+  color:white;
+}
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:22px;
+}
+.product-card{
+  background:white;
+  border:1px solid #e8ebef;
+  border-radius:9px;
+  overflow:hidden;
+  transition:.25s;
+  display:flex;
+  flex-direction:column;
+}
+.product-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 30px rgba(16,29,50,.12);
+}
+.image-wrap{
+  height:230px;
+  padding:15px;
+  background:#f7f8fa;
+  position:relative;
+}
+.image-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+.product-code{
+  position:absolute;
+  top:12px;
+  left:12px;
+  background:var(--navy);
+  color:white;
+  padding:7px 10px;
+  font-size:11px;
+  font-weight:bold;
+  border-radius:3px;
+}
+.product-info{
+  padding:19px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.product-info h3{
+  font-size:17px;
+  color:var(--navy);
+  margin-bottom:9px;
+}
+.product-info p{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.6;
+}
+.moq{
+  margin-top:15px;
+  padding:10px;
+  background:#fff9dc;
+  color:#765900;
+  font-size:13px;
+  font-weight:bold;
+  border-radius:4px;
+}
+.enquire{
+  display:block;
+  text-align:center;
+  background:var(--navy);
+  color:white;
+  text-decoration:none;
+  padding:13px;
+  border-radius:4px;
+  margin-top:15px;
+  font-size:13px;
+  font-weight:bold;
+}
+.enquire:hover{background:#263e60}
+.empty{
+  grid-column:1/-1;
+  text-align:center;
+  padding:40px;
+  color:var(--muted);
+}
+.custom{
+  background:var(--navy);
+  color:white;
+  padding:55px 20px;
+  text-align:center;
+}
+.custom h2{font-size:30px;margin-bottom:14px}
+.custom p{
+  color:#d3dce9;
+  line-height:1.7;
+  max-width:650px;
+  margin:auto;
+}
+.custom a{
+  display:inline-block;
+  background:var(--yellow);
+  color:var(--navy);
+  padding:14px 23px;
+  text-decoration:none;
+  border-radius:4px;
+  font-weight:bold;
+  margin-top:22px;
+}
+footer{
+  background:#091322;
+  color:white;
+  padding:40px 7% 20px;
+}
+.footer-content{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:30px;
+}
+footer h3{color:var(--yellow);margin-bottom:13px}
+footer p{
+  color:#b9c4d3;
+  font-size:13px;
+  line-height:1.9;
+}
+footer a{color:var(--yellow);text-decoration:none}
+.copyright{
+  border-top:1px solid #344154;
+  margin-top:30px;
+  padding-top:18px;
+  text-align:center;
+  font-size:12px;
+  color:#9ba8b8;
+}
+@media(max-width:950px){
+  .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:650px){
+  header{justify-content:center;text-align:center}
+  nav{justify-content:center;gap:15px}
+  .hero{padding:55px 22px}
+  .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .image-wrap{height:170px;padding:8px}
+  .product-info{padding:12px}
+  .product-info h3{font-size:14px}
+  .product-info p{font-size:12px}
+  .container{padding:40px 12px}
+}
+@media(max-width:380px){
+  .product-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Z-SHIELD<span>SAFE EVERY SHIFT</span></div>
+  <nav>
+    <a href="index.html">HOME</a>
+    <a href="products.html">PRODUCTS</a>
+    <a href="index.html#about">ABOUT</a>
+    <a href="index.html#contact">CONTACT</a>
+  </nav>
+  <a class="header-btn" href="https://wa.me/917303215936">GET A QUOTE</a>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-label">INDUSTRIAL SAFETY SOLUTIONS</div>
+    <h1>Protection That Works.<br><span>Quality You Trust.</span></h1>
+    <p>
+      Explore our range of industrial safety products and workwear.
+      Bulk supply, customized branding and private labelling solutions
+      for businesses across India.
+    </p>
+    <a href="#catalogue" class="hero-btn">EXPLORE PRODUCTS →</a>
+  </div>
+</section>
+
+<div class="trust">
+  <div>✓ BULK ORDER SUPPLY</div>
+  <div>✓ PRIVATE LABELLING</div>
+  <div>✓ CUSTOM BRANDING</div>
+  <div>✓ PAN INDIA ENQUIRIES</div>
+</div>
+
+<main class="container" id="catalogue">
+
+  <div class="section-heading">
+    <small>OUR PRODUCT RANGE</small>
+    <h2>Explore Our Products</h2>
+    <p>Industrial safety essentials for your workforce.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="All">All Products</button>
+    <button class="filter-btn" data-filter="Jackets">Safety Jackets</button>
+    <button class="filter-btn" data-filter="Shoes">Safety Shoes</button>
+    <button class="filter-btn" data-filter="Helmets">Helmets</button>
+    <button class="filter-btn" data-filter="Dungarees">Dungarees</button>
+    <button class="filter-btn" data-filter="Boiler Suits">Boiler Suits</button>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+
+</main>
+
+<section class="custom">
+  <h2>Need Custom Branding?</h2>
+  <p>
+    Give your safety products your own brand identity.
+    Ask us about private labelling, customized logos and bulk orders.
+  </p>
+  <a href="https://wa.me/917303215936?text=Hello%20Z-SHIELD%2C%20I%20want%20to%20enquire%20about%20custom%20branding.">
+    DISCUSS YOUR REQUIREMENT
+  </a>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div>
+      <h3>Z-SHIELD</h3>
+      <p>Safe Every Shift</p>
+      <p>Industrial Safety Products & Workwear</p>
+    </div>
+    <div>
+      <h3>Company Details</h3>
+      <p>RN SONS & CO.</p>
+      <p>Bawana, Delhi - 110039, India</p>
+    </div>
+    <div>
+      <h3>Contact Us</h3>
+      <p>Phone: +91 73032 15936</p>
+      <p>Email: akibhasanah95@gmail.com</p>
+      <p><a href="https://wa.me/917303215936">WhatsApp Enquiry</a></p>
+    </div>
+  </div>
+  <div class="copyright">
+    © 2026 Z-SHIELD | All Rights Reserved.
+  </div>
+</footer>
+
+<script>
+const products = [
+  ["SJ-01","Safety Jacket","Jackets","100 Pieces"],
+  ["SJ-02","Safety Jacket","Jackets","100 Pieces"],
+  ["SJ-03","Safety Jacket","Jackets","50 Pieces"],
+  ["SJ-04","Safety Jacket","Jackets","50 Pieces"],
+  ["SJ-05","Safety Jacket","Jackets","50 Pieces"],
+  ["SJ-06","Safety Jacket","Jackets","30 Pieces"],
+  ["SJ-07","Safety Jacket","Jackets","100 Pieces"],
+  ["SJ-08","Safety Jacket","Jackets","30 Pieces"],
+
+  ["SS-01","Safety Shoes","Shoes","150 Pairs"],
+  ["SS-02","Safety Shoes","Shoes","150 Pairs"],
+  ["SS-03","Safety Shoes","Shoes","100 Pairs"],
+  ["SS-04","Safety Shoes","Shoes","100 Pairs"],
+  ["SS-05","Safety Shoes","Shoes","100 Pairs"],
+  ["SS-06","Safety Shoes","Shoes","100 Pairs"],
+  ["SS-07","Safety Shoes","Shoes","100 Pairs"],
+  ["SS-08","Safety Shoes","Shoes","100 Pairs"],
+
+  ["HM-01","Safety Helmet","Helmets","50 Pieces"],
+  ["HM-02","Safety Helmet","Helmets","50 Pieces"],
+  ["HM-03","Safety Helmet","Helmets","100 Pieces"],
+  ["HM-04","Safety Helmet","Helmets","100 Pieces"],
+
+  ["DG-01","Dungaree","Dungarees","50 Pieces"],
+  ["DG-02","Dungaree","Dungarees","50 Pieces"],
+
+  ["BS-01","Boiler Suit","Boiler Suits","50 Pieces"],
+  ["BS-02","Boiler Suit","Boiler Suits","50 Pieces"]
+];
+
+const descriptions = {
+  Jackets:"High-visibility industrial safety workwear.",
+  Shoes:"Industrial safety footwear for workplace protection.",
+  Helmets:"Industrial head protection equipment.",
+  Dungarees:"Industrial protective workwear.",
+  "Boiler Suits":"Industrial protective workwear."
+};
+
+const grid = document.getElementById("productGrid");
+
+function showProducts(category){
+  const filtered = category === "All"
+    ? products
+    : products.filter(p => p[2] === category);
+
+  grid.innerHTML = filtered.length
+    ? filtered.map(p => `
+      <article class="product-card">
+        <div class="image-wrap">
+          <span class="product-code">${p[0]}</span>
+          <img src="images/${p[0]}.jpeg"
+               alt="${p[1]} ${p[0]}"
+               loading="lazy">
+        </div>
+        <div class="product-info">
+          <h3>${p[1]}</h3>
+          <p>${descriptions[p[2]]}</p>
+          <div class="moq">Minimum Order: ${p[3]}</div>
+          <a class="enquire"
+             href="https://wa.me/917303215936?text=${encodeURIComponent("Hello Z-SHIELD, I am interested in " + p[1] + " " + p[0] + ". Please share details.")}"
+             target="_blank">
+             ENQUIRE NOW →
+          </a>
+        </div>
+      </article>
+    `).join("")
+    : '<div class="empty">No products found.</div>';
+}
+
+document.querySelectorAll(".filter-btn").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(b =>
+      b.classList.remove("active")
+    );
+    button.classList.add("active");
+    showProducts(button.dataset.filter);
+  });
+});
+
+showProducts("All");
+</script>
+
+</body>
+</html>

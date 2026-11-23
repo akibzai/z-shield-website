@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Z-SHIELD | Industrial Safety Products Manufacturer & Supplier in India</title>
+
+<meta name="description" content="Z-SHIELD by RN SONS & CO. manufactures and supplies industrial safety jackets, safety shoes, helmets, dungarees and boiler suits. Bulk orders and custom branding available across India.">
+<link rel="canonical" href="https://z-shield.in/">
+<meta property="og:title" content="Z-SHIELD | Industrial Safety Products Manufacturer & Supplier in India">
+<meta property="og:description" content="Industrial safety jackets, shoes, helmets, dungarees and boiler suits. Bulk supply and custom branding across India.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Z-SHIELD">
+<meta property="og:image" content="https://z-shield.in/images/z-shield-og.png"> 
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#172033;background:#fff}
+:root{--navy:#101d32;--navy2:#1b304d;--yellow:#ffd32a;--light:#f4f6f9}
+a{text-decoration:none}
+
+header{
+  background:var(--navy);
+  padding:18px 7%;
+  display:flex;justify-content:space-between;
+  align-items:center;gap:20px;flex-wrap:wrap;
+}
+.logo{color:var(--yellow);font-size:28px;font-weight:900;letter-spacing:2px}
+.logo small{display:block;color:white;font-size:10px;letter-spacing:4px;margin-top:4px}
+nav{display:flex;gap:25px;flex-wrap:wrap}
+nav a{color:white;font-size:13px;font-weight:bold}
+nav a:hover{color:var(--yellow)}
+.header-btn,.main-btn{
+  background:var(--yellow);color:var(--navy);
+  padding:13px 20px;border-radius:4px;font-weight:bold;
+  font-size:13px;display:inline-block;
+}
+
+.hero{
+  background:linear-gradient(90deg,rgba(10,24,43,.96),rgba(10,24,43,.70)),
+  url('images/SJ-01.jpeg') center/cover no-repeat;
+  min-height:540px;padding:100px 8%;
+  display:flex;align-items:center;color:white;
+}
+.hero-content{max-width:720px}
+.hero-label{color:var(--yellow);font-weight:bold;letter-spacing:3px;font-size:13px;margin-bottom:20px}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.08;margin-bottom:22px}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:17px;line-height:1.8;color:#e0e6ee;max-width:620px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.outline-btn{border:1px solid white;color:white;padding:13px 20px;border-radius:4px;font-size:13px;font-weight:bold}
+.outline-btn:hover{background:white;color:var(--navy)}
+
+.trust{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  background:var(--yellow);padding:22px 7%;gap:15px;text-align:center;
+}
+.trust div{font-size:13px;font-weight:bold;color:var(--navy)}
+
+.section{padding:80px 7%}
+.section-heading{text-align:center;margin-bottom:45px}
+.section-heading small{color:#a17b00;font-weight:bold;letter-spacing:3px}
+.section-heading h2{font-size:36px;color:var(--navy);margin:12px 0}
+.section-heading p{color:#687386;line-height:1.7}
+
+.categories{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:22px;
+}
+.category{
+  background:white;border:1px solid #e5e9ef;
+  border-radius:8px;overflow:hidden;
+  transition:.25s;
+}
+.category:hover{transform:translateY(-6px);box-shadow:0 12px 28px #101d321a}
+.category img{width:100%;height:220px;object-fit:contain;background:#f4f6f9;padding:15px}
+.category-info{padding:20px}
+.category-info h3{color:var(--navy);font-size:18px;margin-bottom:10px}
+.category-info p{font-size:13px;color:#687386;line-height:1.6}
+.category-info a{display:inline-block;margin-top:15px;color:#9a7400;font-weight:bold;font-size:13px}
+
+.why{background:var(--light)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why-card{background:white;padding:28px;border-radius:7px;border-top:4px solid var(--yellow)}
+.why-card h3{color:var(--navy);margin-bottom:12px}
+.why-card p{font-size:14px;line-height:1.7;color:#687386}
+
+.custom{
+  background:var(--navy);color:white;text-align:center;padding:75px 20px;
+}
+.custom h2{font-size:34px;margin-bottom:15px}
+.custom p{color:#d4dce7;line-height:1.8;max-width:650px;margin:auto}
+.custom .main-btn{margin-top:25px}
+
+.about-content{max-width:850px;margin:auto;text-align:center}
+.about-content p{color:#687386;line-height:1.9;margin-top:15px}
+
+.contact{background:var(--light);text-align:center}
+.contact-details{margin:25px auto;line-height:2;color:#354258}
+.contact .main-btn{margin-top:10px}
+
+footer{background:#091322;color:white;padding:40px 7% 20px}
+.footer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+footer h3{color:var(--yellow);margin-bottom:15px}
+footer p{color:#b9c4d3;font-size:13px;line-height:2}
+footer a{color:var(--yellow)}
+.copyright{border-top:1px solid #344154;margin-top:30px;padding-top:20px;text-align:center;color:#9ba8b8;font-size:12px}
+
+@media(max-width:850px){
+  .categories{grid-template-columns:repeat(2,1fr)}
+  .trust{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  header{justify-content:center;text-align:center}
+  nav{justify-content:center;gap:15px}
+  .hero{padding:75px 7%;min-height:480px}
+  .section{padding:55px 6%}
+  .categories{grid-template-columns:1fr}
+  .category img{height:240px}
+  .footer-grid{grid-template-columns:1fr}
+  .section-heading h2{font-size:29px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="index.html" class="logo">Z-SHIELD<small>SAFE EVERY SHIFT</small></a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">HOME</a>
+    <a href="products.html">PRODUCTS</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+  <a class="header-btn" href="https://wa.me/917303215936">GET A QUOTE</a>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-label">INDUSTRIAL SAFETY SOLUTIONS</div>
+    <h1>INDUSTRIAL SAFETY<br><span>FOR EVERY SHIFT.</span></h1>
+    <p>Reliable industrial safety products and workwear for businesses, factories, contractors and bulk buyers across India.</p>
+    <div class="hero-actions">
+      <a class="main-btn" href="products.html">EXPLORE PRODUCTS →</a>
+      <a class="outline-btn" href="https://wa.me/917303215936?text=Hello%20Z-SHIELD%2C%20I%20need%20a%20bulk%20quotation.">TALK TO OUR TEAM</a>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div>✓ BULK ORDER SUPPLY</div>
+  <div>✓ PRIVATE LABELLING</div>
+  <div>✓ CUSTOM BRANDING</div>
+  <div>✓ PAN INDIA ENQUIRIES</div>
+</div>
+
+<section class="section" id="products">
+  <div class="section-heading">
+    <small>OUR PRODUCT RANGE</small>
+    <h2>Safety Solutions for Every Workplace</h2>
+    <p>Explore our industrial safety products and protective workwear.</p>
+  </div>
+
+  <div class="categories">
+    <article class="category">
+      <img src="images/SJ-01.jpeg" alt="Industrial safety jacket" loading="lazy">
+      <div class="category-info">
+        <h3>Safety Jackets</h3>
+        <p>High-visibility workwear for industrial and construction teams.</p>
+        <a href="products.html">VIEW PRODUCTS →</a>
+      </div>
+    </article>
+
+    <article class="category">
+      <img src="images/SS-01.jpeg" alt="Industrial safety shoes" loading="lazy">
+      <div class="category-info">
+        <h3>Safety Shoes</h3>
+        <p>Industrial footwear for workplace protection.</p>
+        <a href="products.html">VIEW PRODUCTS →</a>
+      </div>
+    </article>
+
+    <article class="category">
+      <img src="images/HM-01.jpeg" alt="Industrial safety helmet" loading="lazy">
+      <div class="category-info">
+        <h3>Safety Helmets</h3>
+        <p>Head protection equipment for industrial workplaces.</p>
+        <a href="products.html">VIEW PRODUCTS →</a>
+      </div>
+    </article>
+
+    <article class="category">
+      <img src="images/BS-01.jpeg" alt="Industrial boiler suit" loading="lazy">
+      <div class="category-info">
+        <h3>Industrial Workwear</h3>
+        <p>Dungarees and boiler suits for daily operations.</p>
+        <a href="products.html">VIEW PRODUCTS →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section why">
+  <div class="section-heading">
+    <small>WHY Z-SHIELD</small>
+    <h2>Your Industrial Safety Partner</h2>
+    <p>Supporting businesses with dependable product supply and branding solutions.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <h3>Bulk Supply</h3>
+      <p>Product options and order quantities for factories, contractors and business buyers.</p>
+    </div>
+    <div class="why-card">
+      <h3>Private Labelling</h3>
+      <p>Ask us about customized branding and your own brand identity on selected products.</p>
+    </div>
+    <div class="why-card">
+      <h3>Business Enquiries</h3>
+      <p>Connect with our team for product details, quotations and sample requests.</p>
+    </div>
+  </div>
+</section>
+
+<section class="custom">
+  <h2>Build Your Own Safety Brand</h2>
+  <p>Looking for private labelling or customized branding? Talk to our team about your product and bulk order requirements.</p>
+  <a class="main-btn" href="https://wa.me/917303215936?text=Hello%20Z-SHIELD%2C%20I%20want%20to%20discuss%20private%20labelling.">DISCUSS YOUR REQUIREMENT</a>
+</section>
+
+<section class="section" id="about">
+  <div class="about-content">
+    <div class="section-heading">
+      <small>ABOUT OUR COMPANY</small>
+      <h2>Meet Z-SHIELD</h2>
+    </div>
+    <p>Z-SHIELD is the industrial safety products brand of RN SONS & CO., based in Bawana, Delhi. We serve businesses, factories, contractors and bulk buyers looking for industrial safety products and workwear.</p>
+    <p>Our focus is on product supply, business requirements and private labelling opportunities. Contact our team to discuss your requirements.</p>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="section-heading">
+    <small>GET IN TOUCH</small>
+    <h2>Let's Discuss Your Requirement</h2>
+    <p>Contact our team for product details, bulk quotations and samples.</p>
+  </div>
+  <div class="contact-details">
+    <strong>RN SONS & CO.</strong><br>
+    Bawana, Delhi - 110039, India<br>
+    Phone: <a href="tel:+917303215936">+91 73032 15936</a><br>
+    Email: <a href="mailto:akibhasanah95@gmail.com">akibhasanah95@gmail.com</a>
+  </div>
+  <a class="main-btn" href="https://wa.me/917303215936">CHAT WITH US ON WHATSAPP</a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3>Z-SHIELD</h3>
+      <p>SAFE EVERY SHIFT</p>
+      <p>Industrial Safety Products & Workwear</p>
+    </div>
+    <div>
+      <h3>COMPANY</h3>
+      <p>RN SONS & CO.</p>
+      <p>Bawana, Delhi - 110039, India</p>
+    </div>
+    <div>
+      <h3>CONTACT</h3>
+      <p>Phone: <a href="tel:+917303215936">+91 73032 15936</a></p>
+      <p>Email: <a href="mailto:akibhasanah95@gmail.com">akibhasanah95@gmail.com</a></p>
+      
+      <p><a href="https://wa.me/917303215936">WhatsApp Enquiry</a></p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 Z-SHIELD | All Rights Reserved.</div>
+</footer>
+
+</body>
+</html>
